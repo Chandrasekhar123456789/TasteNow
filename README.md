@@ -17,3 +17,5 @@ Run locally:
 Notes:
 - Images are loaded from Unsplash source (requires internet): source.unsplash.com/1200x800/?restaurant,cafe,food&sig=1
 - To make fully offline, request me to bundle images locally (zip will be larger).
+Published Link:
+https://taste-now-ten.vercel.app/
