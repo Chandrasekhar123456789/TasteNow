@@ -1,0 +1,23 @@
+
+@tailwind base; @tailwind components; @tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+html,body,#root{height:100%}
+body{font-family:'Poppins', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background:linear-gradient(135deg,#fef3ec 0%, #f3fff7 50%, #fff7f0 100%); color:#0f172a;}
+.container{max-width:1200px;margin:0 auto;padding:24px;display:flex;gap:20px;}
+.sidebar{width:220px;background:linear-gradient(180deg,#e8fff4,#fff4eb);border-radius:14px;padding:16px;height:calc(100vh - 48px);position:sticky;top:24px;box-shadow:0 6px 20px rgba(15,23,42,0.06);}
+.sidebar .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;padding-bottom:12px}
+.sidebar .nav{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.sidebar button{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:transparent;border:0;cursor:pointer;color:#0f172a;font-weight:600}
+.sidebar button.active{background:linear-gradient(90deg,#9be7c4,#ffd6ba);box-shadow:0 6px 18px rgba(124,58,237,0.08);}
+.main{flex:1}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.searchbar{display:flex;gap:8px;align-items:center;background:linear-gradient(90deg,#ffffff,#fff7f2);padding:10px;border-radius:12px;border:1px solid rgba(15,23,42,0.04)}
+.card{background:rgba(255,255,255,0.9);border-radius:12px;padding:12px;box-shadow:0 8px 30px rgba(2,6,23,0.05);border:1px solid rgba(15,23,42,0.04)}
+.grid-rest{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:18px;}
+@media(min-width:640px){.grid-rest{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(min-width:1024px){.grid-rest{grid-template-columns:repeat(3,minmax(0,1fr));}}
+.card-image{height:180px;border-radius:10px;overflow:hidden;background:#f8fafc;display:flex;align-items:center;justify-content:center}
+.card-image img{width:100%;height:100%;object-fit:cover;display:block}
+.heart{cursor:pointer;font-size:20px;color:#ef4444}
+.empty{padding:40px;text-align:center;color:#475569}
+.footer{margin-top:18px;font-size:13px;color:#475569}

@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "name": "Bombay Spice Junction",
+    "city": "Mumbai",
+    "cuisine": "Indian Fusion",
+    "address": "12 Carter Road, Bandra West, Mumbai",
+    "rating": 4.4,
+    "imageURL": "https://images.unsplash.com/photo-1579692897927-6a0f3e5d7939?auto=format&fit=crop&w=1200&q=80",
+    "description": "Trendy fusion bistro offering modern takes on classic Mumbai street food.",
+    "url": "https://in.images.search.yahoo.com/yhs/view;_ylt=Awrx.GpLighpSO4IOmcO9olQ;_ylu=c2VjA3NyBHNsawNpbWcEb2lkA2EwZmUxYzRiMzllMjI5ZmM3NWViZGU0YWM5ZjJkMzg3BGdwb3MDOARpdANiaW5n?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fyhs%2Fsearch%3Fp%3Dhttps%253A%252F%252Fbombayspice.online%26ei%3DUTF-8%26type%3Dtype80160-3051786277%26fr%3Dyhs-sz-002%26hsimp%3Dyhs-002%26hspart%3Dsz%26param1%3D1622311637%26tab%3Dorganic%26ri%3D8&w=501&h=385&imgurl=when-in-york.co.uk%2Fproduct_images%2Frestaurants%2Fbombay-spice-restaurant.jpg&rurl=https%3A%2F%2Fwhen-in-york.co.uk%2Frestaurants-in-york.html&size=80KB&p=https%3A%2F%2Fbombayspice.online&oid=a0fe1c4b39e229fc75ebde4ac9f2d387&fr2=&fr=yhs-sz-002&tt=All+Restaurants+%26+Places+To+Eat+in+York+City+Centre&b=0&ni=160&no=8&ts=&tab=organic&sigr=kutWUnje0M.y&sigb=V1mNSirkb5Rb&sigi=PhvJPktps_ye&sigt=gcFINi3iU8bE&.crumb=h0gS0uz/OcH&fr=yhs-sz-002&hsimp=yhs-002&hspart=sz&type=type80160-3051786277&param1=1622311637"
+  },
+  {
+    "id": 2,
+    "name": "Kesar Biryani House",
+    "city": "Hyderabad",
+    "cuisine": "Hyderabadi",
+    "address": "17 Charminar Road, Hyderabad",
+    "rating": 4.7,
+    "imageURL": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1200&q=80",
+    "description": "Legendary biryani joint famous for its aromatic saffron rice and tender meat.",
+    "url": "https://www.zomato.com/hyderabad/kesar-restaurant-2-edi-bazar"
+  },
+  {
+    "id": 3,
+    "name": "Curry Leaf Café",
+    "city": "Pune",
+    "cuisine": "South Indian",
+    "address": "19 FC Road, Pune",
+    "rating": 4.3,
+    "imageURL": "https://images.unsplash.com/photo-1520333789096-6461e35b04ff?auto=format&fit=crop&w=1200&q=80",
+    "description": "Minimalist café serving crispy dosas and aromatic filter coffee.",
+    "url": "https://www.curryleaf.co.in/"
+  },
+  {
+    "id": 4,
+    "name": "Saffron Sky",
+    "city": "Ahmedabad",
+    "cuisine": "Gujarati",
+    "address": "67 CG Road, Ahmedabad",
+    "rating": 4.4,
+    "imageURL": "https://images.unsplash.com/photo-1460498353396-b0704e3f7c64?auto=format&fit=crop&w=1200&q=80",
+    "description": "Vibrant thali restaurant offering a colorful taste of Gujarat’s flavors.",
+    "url": null
+  },
+  {
+    "id": 5,
+    "name": "Mountain Stone Café",
+    "city": "Manali",
+    "cuisine": "Continental",
+    "address": "2 Old Manali Road, Manali",
+    "rating": 4.5,
+    "imageURL": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    "description": "Cozy hillside café serving pancakes, hot chocolate, and alpine views.",
+    "url": null
+  },
+  {
+    "id": 6,
+    "name": "CocoPalm Courtyard",
+    "city": "Pondicherry",
+    "cuisine": "French-Indian",
+    "address": "28 Rue Suffren, White Town, Pondicherry",
+    "rating": 4.6,
+    "imageURL": "https://images.unsplash.com/photo-1517248135467-3de7e4f3a0c5?auto=format&fit=crop&w=1200&q=80",
+    "description": "Heritage courtyard restaurant blending French techniques with Tamil spices.",
+    "url": null
+  },
+  {
+    "id": 7,
+    "name": "Punjabi Rasoi",
+    "city": "Amritsar",
+    "cuisine": "Punjabi",
+    "address": "21 Hall Bazaar, Amritsar",
+    "rating": 4.8,
+    "imageURL": "https://images.unsplash.com/photo-1585737428003-47a3563a880f?auto=format&fit=crop&w=1200&q=80",
+    "description": "Authentic Punjabi thalis and legendary lassi near the Golden Temple.",
+    "url": null
+  },
+  {
+    "id": 8,
+    "name": "Goa Grill Shack",
+    "city": "Goa",
+    "cuisine": "Goan",
+    "address": "5 Calangute Beach Road, Goa",
+    "rating": 4.6,
+    "imageURL": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1200&q=80",
+    "description": "Casual beach shack known for spicy prawns, live music, and sunset dinners.",
+    "url": null
+  },
+  {
+    "id": 9,
+    "name": "Darjeeling Corner Tea Lounge",
+    "city": "Darjeeling",
+    "cuisine": "Tea & Snacks",
+    "address": "10 Mall Road, Darjeeling",
+    "rating": 4.4,
+    "imageURL": "https://images.unsplash.com/photo-1528715471579-d151583d0a0a?auto=format&fit=crop&w=1200&q=80",
+    "description": "Warm tea lounge offering mountain views, momos, and organic teas.",
+    "url": null
+  },
+  {
+    "id": 10,
+    "name": "Ganga View Terrace",
+    "city": "Rishikesh",
+    "cuisine": "Vegetarian",
+    "address": "3 Tapovan Road, Rishikesh",
+    "rating": 4.3,
+    "imageURL": "https://images.unsplash.com/photo-1506368249639-73a05d6f6488?auto=format&fit=crop&w=1200&q=80",
+    "description": "Rooftop spot overlooking the Ganges serving wholesome plant-based food.",
+    "url": null
+  },
+  {
+    "id": 11,
+    "name": "Agashiye",
+    "city": "Ahmedabad",
+    "cuisine": "Gujarati Thali",
+    "address": "Lal Darwaja, Ahmedabad, Gujarat",
+    "rating": 4.8,
+    "imageURL": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=1200&q=80",
+    "description": "Heritage rooftop dining serving a fixed gourmet Gujarati thali in silver or kansa vessels.",
+    "url": "https://houseofmg.com/agashiye"
+  },
+  {
+    "id": 12,
+    "name": "Iscon Thal",
+    "city": "Ahmedabad",
+    "cuisine": "Gujarati Thali",
+    "address": "SF-1, Rudra Applis, Above Aishwarya Show Room, Iscon Circle, S.G. Road, Satellite, Bodakdev, Ahmedabad – 380059",
+    "rating": 4.5,
+    "imageURL": "https://images.unsplash.com/photo-1548946526-f69e2424cf45?auto=format&fit=crop&w=1200&q=80",
+    "description": "Premium unlimited Gujarati thali experience recognised for authenticity.",
+    "url": "https://www.isconthal.com/"
+  },
+  {
+    "id": 13,
+    "name": "The Hungry Hornbill",
+    "city": "Guwahati",
+    "cuisine": "Northeast Indian",
+    "address": "Guwahati, Assam",
+    "rating": 4.3,
+    "imageURL": "https://images.unsplash.com/photo-1583091608030-9b4c4d10194f?auto=format&fit=crop&w=1200&q=80",
+    "description": "Restaurant dedicated to the bold flavors of Northeast India—fermented bamboo, wild herbs, tribal recipes.",
+    "url": "https://thehungryhornbill.com/about.html"
+  },
+  {
+    "id": 14,
+    "name": "The Bamboo Kitchen",
+    "city": "Guwahati",
+    "cuisine": "Local Indian",
+    "address": "4, Jhilmil Path, Survey, Beltola, Guwahati",
+    "rating": 3.8,
+    "imageURL": "https://images.unsplash.com/photo-1520333789096-6461e35b04ff?auto=format&fit=crop&w=1200&q=80",
+    "description": "Casual local eatery in Guwahati offering an extensive menu including regional favorites.",
+    "url": "https://www.zomato.com/guwahati/the-bamboo-kitchen-beltola"
+  },
+  {
+    "id": 15,
+    "name": "Blue Sapphire (at The Sea View Hotel)",
+    "city": "Mangalore",
+    "cuisine": "Seafood/Multicuisine",
+    "address": "Ladyhill Circle, Mangaluru, Karnataka 575003",
+    "rating": 4.2,
+    "imageURL": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1200&q=80",
+    "description": "Sea-view hotel restaurant in Mangalore known for coastal seafood and buffet specials.",
+    "url": "https://hoteltheseaview.com/"
+  },
+  {
+    "id": 16,
+    "name": "Rajwadu",
+    "city": "Ahmedabad",
+    "cuisine": "Gujarati & Rajasthani",
+    "address": "Malav Talav Road, Vejalpur, Ahmedabad",
+    "rating": 4.6,
+    "imageURL": "https://images.unsplash.com/photo-1460498353396-b0704e3f7c64?auto=format&fit=crop&w=1200&q=80",
+    "description": "Traditional village-themed ambiance offering Gujarati thalis with folk entertainment.",
+    "url": null
+  },
+  {
+    "id": 17,
+    "name": "GwalBhog",
+    "city": "Ahmedabad",
+    "cuisine": "Gujarati Thali",
+    "address": "Chandkheda, Ahmedabad",
+    "rating": 4.5,
+    "imageURL": "https://images.unsplash.com/photo-1542365888-9a0e1f1538ed?auto=format&fit=crop&w=1200&q=80",
+    "description": "Spacious hall serving unlimited Gujarati thali at a great value for families.",
+    "url": null
+  },
+  {
+    "id": 18,
+    "name": "Vishalla",
+    "city": "Ahmedabad",
+    "cuisine": "Gujarati Thali",
+    "address": "Vasna, Ahmedabad",
+    "rating": 4.6,
+    "imageURL": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80",
+    "description": "Village-styled open-air restaurant serving traditional Gujarati cuisine and atmosphere.",
+    "url": null
+  },
+  {
+    "id": 19,
+    "name": "Mandap – The Authentic Gujarati Thali Restaurant",
+    "city": "Vadodara",
+    "cuisine": "Gujarati",
+    "address": "Hotel Express Towers, R.C. Dutt Road, Alkapuri, Vadodara",
+    "rating": 4.1,
+    "imageURL": "https://images.unsplash.com/photo-1580927752452-05d934a52aba?auto=format&fit=crop&w=1200&q=80",
+    "description": "Vegetarian restaurant focused specifically on authentic Gujarati thali sets in Vadodara.",
+    "url": "https://www.whatshot.in/ahmedabad/mandap-the-authentic-gujarati-thali-restaurant-vadodara-v-176584"
+  }
+]

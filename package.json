@@ -1,0 +1,28 @@
+{
+  "name": "tastenow-v2",
+  "version": "1.0.0",
+  "private": true,
+ "scripts": {
+  "check:json": "node check-json.js",
+  "server": "node server/index.js",
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+},
+
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.1",
+    "framer-motion": "^10.12.6"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21",
+    "@vitejs/plugin-react": "4.3.1",
+    "tailwindcss": "3.4.10",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  }
+}
