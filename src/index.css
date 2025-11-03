@@ -1,6 +1,10 @@
 
-@tailwind base; @tailwind components; @tailwind utilities;
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 html,body,#root{height:100%}
 body{font-family:'Poppins', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background:linear-gradient(135deg,#fef3ec 0%, #f3fff7 50%, #fff7f0 100%); color:#0f172a;}
 .container{max-width:1200px;margin:0 auto;padding:24px;display:flex;gap:20px;}
